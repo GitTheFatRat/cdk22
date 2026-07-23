@@ -1,7 +1,6 @@
 import axiosClient from './axiosClient';
 
 const teacherApi = {
-
     getAll: (params) => axiosClient.get('/teachers', { params }),
 
     getById: (id) => axiosClient.get(`/teachers/${id}`),

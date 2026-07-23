@@ -1,11 +1,11 @@
 import { BrowserRouter, useLocation, useNavigate } from "react-router-dom";
 import { Layout, Menu } from 'antd'
 import { TeamOutlined, ApartmentOutlined } from '@ant-design/icons'
-import AppRouters from './routes/AppRoutes'
+import AppRoutes from './routes/AppRoutes'
 
 const { Sider, Content, Header } = Layout
 
-function SiderbarMenu() {
+function SidebarMenu() {
     const location = useLocation();
     const navigate = useNavigate();
 

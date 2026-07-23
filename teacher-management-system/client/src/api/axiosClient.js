@@ -11,7 +11,7 @@ axiosClient.interceptors.response.use(
     (response) => response.data,
     (error) => {
         const message =
-            error.response?.data?.message || error.message || 'Some problem are happened';
+            error.response?.data?.message || error.message || 'Đã có lỗi xảy ra';
         return Promise.reject(new Error(message));
     }
 );
